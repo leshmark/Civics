@@ -41,6 +41,8 @@
 
 **Text-extraction caveat:** the bill PDFs mark amended/deleted language with italics/strikethrough, which the PDF→text conversion loses. Where a section is "as amended," deleted text can appear inline; bills where this materially matters are noted in their entries (SB14, SB48).
 
+**Full-text cache:** the complete converted text of all 42 bills is archived in [`bill-texts/`](bill-texts/) — one markdown file per bill (`SB0033.md` …), each header carrying the source PDF URL. Follow-up questions can be answered from that cache without re-fetching iga.in.gov. It holds the introduced version (.1) as of Dec 17, 2026 only; anything amended or engrossed in session needs a fresh fetch.
+
 ### Flags at a glance
 
 Bills where the operative body goes materially beyond the published digest/short description:

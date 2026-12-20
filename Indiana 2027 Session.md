@@ -61,6 +61,55 @@ Bills where the operative body goes materially beyond the published digest/short
 - **[SB25](https://iga.in.gov/legislative/2027/bills/senate/25) / [SB42](https://iga.in.gov/legislative/2027/bills/senate/42)**: new tax benefits/changes are temporary — both sunset June 30, 2030 (digest silent).
 - **[SB26](https://iga.in.gov/legislative/2027/bills/senate/26) — Lake County judges**: leaves dead cross-references to repealed statutes in the vacancy statutes.
 
+### Alternative titles at a glance
+
+*The plain-language title written from each bill's body text; ⚠ = flagged above. Each title links to the bill's full entry below.*
+
+| Bill | Alternative title |
+|---|---|
+| **SB11** ⚠ | [Repeal property-tax-credit sunsets; add a county first-time-buyer tax cap; 10% penalty for stale eligibility filings](#sb11--property-tax-credits) |
+| **SB12** | [Bigger police and firefighter death benefits, survivor benefits for stepchildren, DROP stay-back option](#sb12--public-safety-officer-benefits) |
+| **SB13** ⚠ | [Heavier mobile-home fines, posted inspection reports, and sale proceeds of repossessed lots owed to the resident](#sb13--health-sanitation-and-safety-of-mobile-homes) |
+| **SB14** | [A narrower path for people with expunged felony records to hold office](#sb14--qualifications-for-public-office) |
+| **SB15** | [Permanently disabled adult children may collect EG&C survivor pensions](#sb15--eg-and-c-retirement-plan) |
+| **SB16** ⚠ | [Marijuana out of Schedule I - and a new legal defense for non-intoxicated drivers with THC metabolites](#sb16--marijuana-as-schedule-iii-controlled-substance) |
+| **SB18** | [$142,000 for sensory kits for autistic and cognitively disabled people in emergencies](#sb18--sensory-kit-grant-program) |
+| **SB19** | [Four public hearings required before any utility hike of 10% or more](#sb19--energy-utility-rate-increases) |
+| **SB20** | [Data centers must post cleanup bonds and fully dismantle if abandoned](#sb20--decommissioning-data-centers) |
+| **SB21** | [East Chicago school board seats become at-large starting 2030](#sb21--school-city-of-east-chicago-school-board) |
+| **SB22** | [Criminalize privately made firearms and extend the serial-number ban; Level 5 felony](#sb22--privately-made-firearms) |
+| **SB23** | [Stricter necessity and exhaustion tests before schools can suspend or expel](#sb23--expulsion-and-suspension) |
+| **SB24** | [Voluntary family-leave insurance for small businesses, with a 200% tax deduction for employer contributions](#sb24--voluntary-family-leave-insurance-program) |
+| **SB25** ⚠ | [$1,000 school-expenditure write-off and teacher-supplies credit - expiring June 2030](#sb25--tax-benefits-for-education-expenditures) |
+| **SB26** ⚠ | [Lake County judges become elected instead of appointed](#sb26--election-of-lake-county-superior-court-judges) |
+| **SB27** ⚠ | [Cities and counties may run their own air programs - with ordinances stricter than state law](#sb27--air-quality) |
+| **SB28** | [Driver's licenses and ID cards to indicate U.S. citizenship](#sb28--drivers-license-display-of-citizenship-status) |
+| **SB29** ⚠ | [Indiana courts and agencies may refuse to apply foreign laws, judgments, or contract clauses that cut rights - except where businesses choose them](#sb29--application-of-foreign-law) |
+| **SB30** ⚠ | [Closed primaries by party registration; voters with no recorded party get an unknown ballot or are shut out](#sb30--primary-elections) |
+| **SB31** | [The citizenship/immigration-status information chapter made inapplicable to public, charter, and private schools](#sb31--schools) |
+| **SB32** ⚠ | [Noncompete agreements void below $150,000 pay - overriding the physician noncompete statute](#sb32--restriction-on-noncompete-agreements) |
+| **SB33** ⚠ | [Texas-SB8 clone: total ban on abortion-inducing drugs, $100,000 private-suit bounties, and courts stripped of jurisdiction](#sb33--abortion-inducing-drugs) |
+| **SB34** ⚠ | [Rape and child-molesting prosecutions with no deadline - and time-barred cases revived](#sb34--statute-of-limitations) |
+| **SB35** | [Drivers who ignore road-closure barricades pay for their own rescue](#sb35--disregard-of-road-closure-barricades-and-signs) |
+| **SB36** | [$5 million a year for internet-crimes-against-children task forces](#sb36--internet-crimes-against-children-fund) |
+| **SB37** | [School corporations added to the list of authorities that may appoint crossing guards](#sb37--school-crossing-guards) |
+| **SB38** | [Sheriffs barred from employing their spouses as jail matrons (grandfathered excepted)](#sb38--prison-matrons) |
+| **SB39** | [Judges, attorneys, court staff, and jurors barred from prediction-market wagers on their own cases](#sb39--prediction-market-wagers-by-judicial-persons) |
+| **SB40** | [One selected media witness admitted to executions - no recording or communication devices](#sb40--death-penalty-witnesses) |
+| **SB41** ⚠ | [Legalize alkaline hydrolysis with felony and misdemeanor penalties and an operating moratorium until 2028](#sb41--dissolution-of-human-remains) |
+| **SB42** ⚠ | [Short-term rentals lose the homestead deduction and credit - starting with 2028 assessments, expiring 2030](#sb42--use-of-property-as-a-short-term-rental) |
+| **SB43** | [Ban anesthesia limits by insurers and Medicaid; Medicaid enrollment timing fixes; dental payment rules](#sb43--various-health-matters) |
+| **SB45** | [Seizure-recognition training required for school employees with contact with children](#sb45--school-seizure-training) |
+| **SB46** | [Mobile-home parks and landlords cannot prohibit window air conditioners](#sb46--restrictions-on-window-air-conditioning-units) |
+| **SB47** | [One-time $150-$450 bonus payments to retired state employees and police](#sb47--supplemental-pension-payment) |
+| **SB48** | [Strip the Midwest continental divide water commission of eminent-domain power](#sb48--midwest-continental-divide-commission) |
+| **SB49** | [Cursive writing required in elementary language arts, including charters](#sb49--school-curriculum) |
+| **SB50** | [State agriculture department to staff and support the Indiana FFA](#sb50--administrative-support-for-the-ffa) |
+| **SB51** | [Witness-identity nondisclosure in discovery, and gag orders on the media publishing witness names](#sb51--privacy-protection-for-witnesses-and-victims) |
+| **SB54** ⚠ | [New crime for large age-gap sex with 16-17-year-olds - and sex-offender child-contact protections raised from under-16 to under-18](#sb54--sex-with-a-minor) |
+| **SB55** | [Class B misdemeanor for interfering with attendance at religious worship](#sb55--interference-with-religious-worship) |
+| **SB57** | [Public officers lose office upon any felony - or any misdemeanor crime against a child](#sb57--removal-from-office) |
+
 ---
 
 ### [SB11 — Property tax credits](https://iga.in.gov/legislative/2027/bills/senate/11)

@@ -64,6 +64,40 @@ Post-midterm (Nov 2026) address to movement supporters. Sanders credits the prog
 
 > Bill lists compiled via web research on Dec 22, 2026 (Google News + congress.gov/Wikipedia where reachable); bill numbers given only where confirmed. The 119th Congress ends Jan 3, 2027 — bills still in committee will die at adjournment and must be reintroduced in the 120th (Democrats take the majority then); re-verify at that point.
 
+## Fact-check
+
+Claims checked against federal data (Federal Reserve Distributional Financial Accounts, CMS national health expenditure, SSA, Copernicus/WMO) and contemporaneous reporting. As of Dec 22, 2026.
+
+### Accurate
+
+- **"Minimum wage currently at $7.25… not raised for a very, very long time"** — true: unchanged since July 24, 2009, i.e. 17 years at this speech (CBS News, Dec 17, 2026). His "$20" is a ask, not a bill figure — his own Raise the Wage Act is $17 and Murphy/Blumenthal's is $25 (Time, Dec 16, 2026).
+- **Health system "at 18% of the GDP, close to $6 trillion"** — matches CMS: national health spending reached $5.7 trillion in 2025 (+7.6%), and the health share of GDP rose to 18.5%, up from 18.1% in 2024 (CMS via MedPage Today, Dec 17, 2026).
+- **President "just exercised [a veto] today… on the Epstein papers"** — Trump vetoed the Epstein Files Transparency Act II, addressing his veto message to the House late Dec. 16; Congress overrode it Dec. 17, the House vote 415–5 (WRAL; NPR, Dec 17; Guardian, Dec 20). The video posted Dec 18, so "today" is consistent.
+- **"Musk himself put something like $500 million" in the last election** — true: post-election FEC filings put Musk's 2026 giving above $500M (CNBC, Dec 4, 2026), roughly $486M of it to super PACs (Dec 3); OpenSecrets had $445M as of early Nov. "Something like" is right.
+- **"Last November was the hottest November on record. October was the hottest October on record. 2026, 2025, 24, 23 are the four hottest years"** — Copernicus: Nov 2026 was the hottest November and the first full month above 2 °C above pre-industrial (Dec 9, 2026); Oct 2026 the hottest October (Nov 6, 2026). WMO State of the Climate 2026 (Nov 9, 2026): "the past 12 years have individually been the warmest on record, with the past four years being the top four."
+- **"$10 million a year pays the same into Social Security as somebody making about $186,000"** — essentially right: the 2026 taxable maximum is $184,500; the 2027 cap rises to about $192,300 (announced Oct 2026; +$483.60 of worker tax). His "~$186,000" is a slight rounding of the figure in effect (SSA; Wikipedia — Social Security wage base).
+- **Democrats now hold House and Senate majorities** — true: Democrats won control of both chambers in the Nov 3, 2026 midterms (Common Dreams, Nov 20, 2026), and progressive caucus gains are widely reported (NYT "14 Numbers," Dec 14, 2026).
+
+### Broadly accurate, with caveats
+
+- **"Some 15 million Americans were thrown off the health care they have"** — a projection, not a counted head. Analysts put combined losses from the 2025 law's Medicaid cuts plus lapsed ACA credits in the 11–15M range; trackers document "millions" already dropped (CBPP Health Coverage Tracker, Sep 29, 2026; CEPR, Oct 28, 2026; Commonwealth Fund, Oct 22, 2026).
+- **"60% of our people living paycheck to paycheck"** — tracks the Financial Health Network's long-running self-reported series (~59–60% in the Sep 2025 report); 2026 surveys (NYT, Sep 18; Pew, Oct 14: many Americans can't afford basic necessities) point the same way. Self-reported and methodology-caveated, not an objective measure.
+- **Billionaires "paying an effective tax rate lower than a truck driver or a waitress"** — supported for the ultra-wealthy: ProPublica's IRS-records analysis (Jun 2021) found the 25 richest U.S. families paid a mean effective federal tax rate of 23.8% (2014–18) vs ~29% for the bottom half. "In some cases" carries the claim, but the direction is real.
+- **"Over the last 50 years, a massive transfer of wealth from the bottom 90% to the top 1%"** — direction supported, window loose: the Fed's own record begins 1989, over which the top 1%'s wealth share rose from ~23% to a record 32.5% (Q2 2026) while the bottom 90%'s share fell by a similar margin (Fed DFA; CBS News, Jan 21, 2026).
+- **Iran war — "dozens of American lives"** — the Pentagon's official toll is 21 dead, 865 wounded (Washington Post/NYT, Oct 10, 2026); it then *lowered* the count, drawing undercount allegations (ABC, Dec 19, 2026; Washington Post, Sep 19, 2026), and the Navy reported 14 suicides among carrier-deployed personnel since the war began (CNBC, Dec 8, 2026). "Dozens" is ahead of the official battle-death toll but defensible if non-hostile deaths and the undercount dispute are included. The war's "illegality" is a contested legal assertion, not a settled fact (no AUMF; war-powers record above).
+- **"Highest rate of childhood poverty in the industrialized world"** — true on relative measures (OECD/UNICEF: below 50–60% of median income), where the U.S. sits at or near the bottom of rich countries and the claim "mostly holds up" (DW/Reason analysis, Nov 24, 2026); false on the Census material measure, where child poverty actually fell 2024→2025 (Census.gov, Oct 29, 2026).
+
+### Overstated or unsupported
+
+- **"Top 1% owning more wealth than the bottom 93%"** — overstated in the dataset he usually cites. Fed Distributional Financial Accounts, Q2 2026: the top 1% hold 32.5% of U.S. wealth; the bottom ~90% hold ~32% (roughly parity), and the bottom 93% clearly more than the top 1%. The "top 1% beats the bottom 90%" version is about right; "93" is off by a dozen points (Fed DFA; CBS News, Jan 21, 2026; the claim also appears in his Guardian op-ed, Nov 28, 2026).
+- **"Musk alone owns more wealth than the bottom 53% of households"** — unsupported by any standard dataset. Fed DFA: the bottom 50% of households alone hold 2.3% of U.S. wealth — several trillion dollars — while Musk's fortune is reported near $900B–$1T (Dec 2026). The comparison is off by roughly an order of magnitude.
+- **"I did my best last year to defund the huge increase ICE got in the big beautiful bill. Got a majority of votes in the Senate, but I needed 60"** — the recorded vote did not reach a majority: the Senate rejected his amendment to redirect ICE's $75B (One Big Beautiful Bill appropriation) to Medicaid on Jan 30, 2026, **49–51** — 11 short of a majority, not just short of 60 (Common Dreams, Jan 30, 2026; Nov 20, 2026 recap).
+- **Wealth tax "raise some $4 trillion over a 10-year period"** — that is the sponsor's own arithmetic for the Sanders–Khanna 5% billionaire levy, billed at $4.4T over 10 years (The Hill/Forbes, Mar 3, 2026); independent scoring (Tax Foundation; AEI, Mar 2026) finds revenue would come in materially below that. Treat as proposal, not finding.
+
+### Self-reported figures (echoed, not independently verified)
+
+- **"55 rallies in 27 states… over 340,000 Americans" over 18 months; "three progressive senators and 15 new progressives" elected** — his office's own tallies, repeated as stated by press coverage (The Nation, Dec 21, 2026; CBS Face the Nation transcript, Dec 20, 2026). Contemporaneous reporting supports the rally volume ("over 20 rallies in October alone," Politico, Nov 5, 2026); the exact count of newly elected "progressives" depends on the definition.
+
 ---
 
 ## Full transcript (auto-captions, timestamps removed)

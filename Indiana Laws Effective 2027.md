@@ -28,6 +28,37 @@ Where two acts amend the **same section with the same deferred date**, the **lat
 - **[P.L.68-2025 / SB 1](https://iga.in.gov/legislative/2025/bills/senate/1):** toll-road veterans/disability assistance (its §194, IC 8-9.5-8-17) not in the visible preview of the giant tax bill.
 - **[P.L.213-2025 / HB 1001](https://iga.in.gov/legislative/2025/bills/house/1001):** the police/firefighter-style salary matrices (IC 10-11-2-13, -28.5, 14-9-8-28) not in the visible preview of the budget act.
 
+### Alternative titles at a glance
+
+*The plain-language title written from each act's 2027-effective body text; ⚠ = flagged above. Each title links to the act's full entry below.*
+
+| Act | Alternative title |
+|---|---|
+| **P.L.23** ⚠ | ["Technical corrections" that rewrite county local-income-tax distribution rules as of Jul 1, 2027](#pl23-2026--hea-1088-concerning-general-provisions) |
+| **P.L.24** | [Esthetician/electrologist licensing: a combined 600-hour education bar starts Jul 1, 2027](#pl24-2026--hea-1131-concerning-professions-and-occupations) |
+| **P.L.25** ⚠ | [First-time CPA exam candidates need 120 college hours OR an accounting degree](#pl25-2026--hea-1147-concerning-professions-and-occupations) |
+| **P.L.44** ⚠ | [Indiana Sports Corporation's public money: state audit supervision, and its spending floor cut from 30% to 20%](#pl44-2026--sea-27-concerning-state-and-local-administration-and-to-make-an-appropriation) |
+| **P.L.58** | [Child-care tax credit expansion — plus TIF allocation-area rules that flip in 2027 (then get rewritten by HB 1210)](#pl58-2026--hea-1177-concerning-taxation) |
+| **P.L.63** ⚠ | [Medicaid eligibility: no self-attestation without verification — and FSSA must data-match the state lottery and gaming commission](#pl63-2026--sea-1-concerning-human-services-and-to-make-an-appropriation) |
+| **P.L.64** ⚠ | [Bail reform: counsel and indigency screening before the initial hearing, new "violent arrestee" detention sections](#pl64-2026--sea-2-concerning-criminal-law-and-procedure) |
+| **P.L.70** ⚠ | [Indiana crime guns task force gets an executive board — IMPD's chief chairs, the state police superintendent vice-chairs](#pl70-2026--sea-148-concerning-local-government) |
+| **P.L.99** ⚠ | [Straight-party voting machinery — 15 sections of ballot law, including no touch-screen straight-party button in some electronic systems](#pl99-2026--hea-1377-concerning-elections) |
+| **P.L.100** ⚠ | [A new social-media liability regime for platforms used by under-16s — buried in a bill digested as data/workforce/Ivy Tech housekeeping](#pl100-2026--hea-1408-concerning-education) |
+| **P.L.106** ⚠ | [Hospitals must hand the state patient-level discharge data every quarter, within 120 days](#pl106-2026--sea-76-concerning-state-and-local-administration) |
+| **P.L.128** | [The income-tax "penny" phaseout begins: a new IC 5-36.5 payment mechanism for cash transactions after Dec 31, 2026](#pl128-2026--sea-243-concerning-taxation) |
+| **P.L.145** ⚠ | [The "no substantive change" omnibus whose 2027 versions rewrite the bail "violent arrestee" definition and the hospital-data deadline](#pl145-2026--sea-80-concerning-general-provisions) |
+| **P.L.150** | [Teacher degree-based salary rules, and enrollment triggers for state-university programs](#pl150-2026--sea-204-concerning-education) |
+| **P.L.151** ⚠ | ["Participating innovation network" charter schools run by a single school board — plus a complexity-index rewrite and referendum levy caps](#pl151-2026--sea-239-concerning-education) |
+| **P.L.152** | [The DHS reorganization: fire marshal, building codes, battery-storage standards, and 243 sections of agency consolidation land Jul 1, 2027](#pl152-2026--hea-1003-concerning-state-and-local-administration-and-to-make-an-appropriation) |
+| **P.L.156** ⚠ | [BMV: an EV/hybrid supplemental registration fee, digital IDs, and new license/credential rules](#pl156-2026--hea-1200-concerning-motor-vehicles) |
+| **P.L.157** ⚠ | [Election audits, and public notice moves from "newspapers" to "qualified publications"](#pl157-2026--hea-1210-concerning-state-and-local-administration-and-to-make-an-appropriation) |
+| **P.L.159** ⚠ | [School scholarship tax credits: the granting organization must now be a 501(c)(3)](#pl159-2026--hea-1266-concerning-education) |
+| **P.L.162** ⚠ | [Property-tax conformity: a rewritten educational/scientific-building exemption, live Jan 1, 2027](#pl162-2026--hea-1406-concerning-taxation) |
+| **P.L.52-25** | [Cumberland (and Speedway) leave the consolidated city of Indianapolis on Jan 1, 2027](#pl52-2025--h-1131-concerning-local-government) |
+| **P.L.68-25** ⚠ | [Toll-road veterans/disability assistance — §194 of a tax bill nobody's digest mentions](#pl68-2025--s-1-concerning-taxation-and-to-make-an-appropriation) |
+| **P.L.85-25** | [CPA licensure needs practical experience — two years on one path, one year on the others](#pl85-2025--h-1143-concerning-professions-and-occupations) |
+| **P.L.213-25** ⚠ | [Salary matrices raise state police, capitol police, and DNR officer pay on Jul 1, 2027](#pl213-2025--h-1001-concerning-state-and-local-administration-and-to-make-an-appropriation--the-state-budget-act) |
+
 ---
 
 ## 2026-session acts with 2027-effective provisions (20 acts)

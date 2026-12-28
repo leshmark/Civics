@@ -162,7 +162,7 @@ Where two acts amend the **same section with the same deferred date**, the **lat
 ### [P.L.156-2026 — HEA 1200 (concerning motor vehicles)](https://iga.in.gov/legislative/2026/bills/house/1200)
 *Alternative title, from the body text: "BMV: an EV/hybrid supplemental registration fee, digital IDs, and new license/credential rules"*
 - Approved Mar 12, 2026 · **Jan 1, 2027:** IC 9-18.1-5-12; 9-18.5-2-1; 9-24-10-1; 9-24-12-4, -12-6; 9-24-16-4.5, -16-5
-- Body summary: "The supplemental fee in this section applies … to each electric vehicle and hybrid vehicle that is required to be registered under this article" (IC 9-18.1-5-12); personalized plates; exam/renewal/replacement-credential and digital-ID rules.
+- Body summary: "The supplemental fee in this section applies … to each electric vehicle and hybrid vehicle that is required to be registered under this article" (IC 9-18.1-5-12) — **EV $150, hybrid $50** per registration, annually re-indexed by the BMV (IC 6-6-1.6 factor, rounded to the nearest dollar); exempt: motor-carrier-fuel-tax vehicles (IC 6-6-4.1), low-speed vehicles, motor-driven cycles; revenue to the local road and bridge matching grant fund (IC 8-23-30-2). Also: personalized plates; exam/renewal/replacement-credential and digital-ID rules.
 - Flag: ⚠ beyond visible digest: the EV/hybrid supplemental fee is not mentioned in the preview (plates, rear-view cameras, variable speed limits; truncates at "Amends the required age…").
 
 ### [P.L.157-2026 — HEA 1210 (concerning state and local administration and to make an appropriation)](https://iga.in.gov/legislative/2026/bills/house/1210)

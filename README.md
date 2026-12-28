@@ -2,6 +2,8 @@
 
 Indiana General Assembly reference plus national politics notes.
 
+This is its own public repo ([github.com/leshmark/Civics](https://github.com/leshmark/Civics)), included in [leshmark/NOTES](https://github.com/leshmark/NOTES) as a git submodule at `Civics/`. `../prompt-library.md` links below resolve inside the NOTES checkout; standalone, the prompt library lives in the NOTES repo root.
+
 - [Indiana 2027 Session.md](<Indiana 2027 Session.md>) — session facts, bill statuses, and plain-language alternative titles/summaries for all 42 prefiled 2027 bills.
 - [bill-texts/](bill-texts/) — cached full converted texts of those bills (SB0011–SB0057, introduced version .1 only). Check here before re-fetching anything.
 - [Indiana Laws Effective 2027.md](<Indiana Laws Effective 2027.md>) — every Indiana law with provisions that take effect in calendar 2027: the 20 acts of the 2026 session with deferred Jan 1 / Jul 1, 2027 dates (bail reform, straight-party voting, youth social-media rules, the DHS reorganization, "penny" phaseout…), four 2025 acts whose provisions flip in 2027, one-off dates and sunsets; each entry links to its IGA bill page and carries an alternative title and a Flag line written from the operative 2027 body text vs. the published digest (same convention as Indiana 2027 Session.md); compiled Dec 28, 2026 from the cached Acts PDF + Code HTML, with the gotchas for doing it right.

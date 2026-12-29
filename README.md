@@ -1,6 +1,6 @@
 # Civics
 
-Indiana General Assembly reference plus national politics notes.
+Indiana General Assembly reference plus national politics notes and conflict-history reference.
 
 This is its own public repo ([github.com/leshmark/Civics](https://github.com/leshmark/Civics)), included in [leshmark/NOTES](https://github.com/leshmark/NOTES) as a git submodule at `Civics/`. `../prompt-library.md` links below resolve inside the NOTES checkout; standalone, the prompt library lives in the NOTES repo root.
 
@@ -10,6 +10,7 @@ This is its own public repo ([github.com/leshmark/Civics](https://github.com/les
 - [Indiana Flood Relief 2026.md](<Indiana Flood Relief 2026.md>) — government remedies (FEMA/SDRF/SBA/IRS) for the record August 2026 central-Indiana flooding; status as of Dec 18, 2026.
 - [Congress 2027 Agenda.md](<Congress 2027 Agenda.md>) — the national House (Jeffries) and Senate (Schumer) opening agendas for the 120th Congress, as announced Dec 18, 2026, plus the 60-vote/veto hurdles.
 - [BernieSanders-HowWeTakeOnTrumpIn2027.md](BernieSanders-HowWeTakeOnTrumpIn2027.md) — Bernie Sanders' Dec 18, 2026 speech on the 2027 fight: summary, 13 action items with why/how and supporting legislation, each cross-checked against the Schumer Senate agenda (see above), a tiered fact-check of the speech's claims with linked sources, and the full transcript.
+- [Israel-Palestine-conflict-history.md](Israel-Palestine-conflict-history.md) — annotated timeline of the Israeli-Palestinian conflict, from the pre-1948 Mandate era through the 2023–present war (moved from Writing/ Dec 28, 2026).
 - [Indiana Public Notices and Meetings.md](<Indiana Public Notices and Meetings.md>) — statutory compilation of required public notices, meetings, and comment periods (publication plumbing in IC 5-3-1/5-3-5, Open Door Law IC 5-14-1.5, APA rulemaking, budget/zoning/annexation/tax-sale notices), every cite verified against the 2026 Indiana Code, plus a schema for a notice-subscription database. Includes a "Cite traps" table of Indiana cites that handbooks still get wrong.
 - [code-texts/](code-texts/) — **local cache, gitignored**: the iga.in.gov bulk HTML export of the full Indiana Code (2026) plus the Constitution/Noncode Statutes/Acts PDFs. Check here before fetching code text; re-download recipe in [`../prompt-library.md`](../prompt-library.md).
 - [tools/](tools/) — `icextract.py` (pull a section's text / list a citation series) and `where.py` (find which sections contain a phrase) for querying `code-texts/`.
